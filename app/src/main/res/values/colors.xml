@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <color name="secondaryColor">#F6F8F7</color>
+        <color name="textColor">#212121</color>
+        <color name="dividerColor">#E0E0E0</color>
+        <color name="menu_bg">#A8F1F0</color>
+
+</resources>

@@ -1,0 +1,28 @@
+<resources>
+
+
+        <string name="app_name">Vehicle Loan</string>
+        <string name="price">Vehicle Price (RM)</string>
+        <string name="down_payment">Down Payment (RM)</string>
+        <string name="loan_period">Loan Period (Years)</string>
+        <string name="interest_rate">Interest Rate (%)</string>
+        <string name="about">About</string>
+        <string name="menu_home">Home</string>
+        <string name="menu_about">About</string>
+
+
+        <string name="author_name">Nor Alia Natasya binti Mohd Norsori</string>
+        <string name="author_matric">Matric No: 2023268356</string>
+        <string name="author_course">Course: CSC508 - Mobile Programming</string>
+        <string name="copyright_text">© 2025 All Rights Reserved</string>
+        <string name="github_url">https://github.com/tasya/yourrepo</string>
+        <string name="about_title">About Us</string>
+
+
+        <!-- Button -->
+        <string name="btn_calculate">CALCULATE</string>
+        <string name="btn_reset">RESET</string>
+        <string name="btn_back">BACK</string>
+
+
+</resources>
